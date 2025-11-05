@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+<head>
+  <title>My cv</title>
+</head>
+<body>
+<h1>fadila Kabir CV</h1>
+<h2>Biodata</h2>
+<ol>
+<li>Gender:female</li>
+</ol>
+<h2>Education</h2>
+<h2>skills</h2>
+</body>
+</html>
+
+
+
